@@ -31,9 +31,9 @@ ignoreFiles = ["\\.Rmd$", "_files$", "_cache$", "CLAUDE\\.md$"]
     description = "A website built with Hugo."
 
     # # options for highlight.js (version, additional languages, and theme)
-    highlightjsVersion = "11.11.1"
+    highlightjsVersion = "11.13.0"
     highlightjsCDN = "//cdnjs.cloudflare.com/ajax/libs/"
-    highlightjsLang = ["r", "yaml"]
+    highlightjsLang = []
     highlightjsTheme = "color-brewer"
 
     [params.logo]
