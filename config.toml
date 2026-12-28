@@ -38,9 +38,3 @@ ignoreFiles = ["\\.Rmd$", "_files$", "_cache$", "CLAUDE\\.md$"]
     highlightjsCDN = "//cdnjs.cloudflare.com/ajax/libs/"
     highlightjsLang = []
     highlightjsTheme = "color-brewer"
-
-    [params.logo]
-    url = "logo.png"
-    width = 50
-    height = 50
-    alt = "Logo"

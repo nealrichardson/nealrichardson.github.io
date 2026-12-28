@@ -1,0 +1,9 @@
+{{ define "title" }}Page not found | {{ .Site.Title }}{{ end }}
+{{ define "header" }} {{ partial "header" . }} {{ end }}
+{{ define "main" }}
+<div id="hero">
+  <h1>Page not found</h1>
+  <p>There's nothing at this address. Try the <a href="/">list of posts</a> or my <a href="/talks/">talks</a>.</p>
+</div>
+{{ end }}
+{{ define "footer" }} {{ partial "footer" . }} {{ end }}
