@@ -1,4 +1,4 @@
-baseurl = "/"
+baseurl = "https://enpiar.com/"
 relativeurls = false
 locale = "en-us"
 title = "A Blog"
