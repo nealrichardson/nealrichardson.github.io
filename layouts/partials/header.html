@@ -3,7 +3,7 @@
     <div id="nav-toggle-box">
       <div id="nav-toggle-brand">
         <a href="/">All posts</a>
-      </div><a data-component="toggleme" data-target="#top" href="#" id="nav-toggle"><i class="kube-menu"></i></a>
+      </div><button type="button" id="nav-toggle" aria-label="Menu" aria-controls="top" aria-expanded="false"><i class="kube-menu" aria-hidden="true"></i></button>
     </div>
   </div>
   <div class="hide-sm" id="top">
@@ -26,3 +26,9 @@
       </ul>
     </nav>
   </div>
+  <script>
+    document.getElementById("nav-toggle").addEventListener("click", function () {
+      const hidden = document.getElementById("top").classList.toggle("hide-sm");
+      this.setAttribute("aria-expanded", String(!hidden));
+    });
+  </script>

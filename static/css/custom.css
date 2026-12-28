@@ -223,6 +223,16 @@ figcaption p {
     margin: auto;
 }
 
+/* Undo the default button styling for the menu toggle */
+#nav-toggle, #nav-toggle:hover {
+    min-height: 0;
+    background: none;
+    border: none;
+    color: #000;
+    font: inherit;
+    opacity: 1;
+}
+
 #top #top-nav-extra span, #top #top-nav-extra a {
     border: none;
     padding: 0 8px;
@@ -247,6 +257,13 @@ figcaption p {
 #top {
     height: 50px;
     background: #f8f8f8
+}
+
+/* Let the open menu grow to fit its links on small screens */
+@media (max-width: 768px) {
+    #top {
+        height: auto;
+    }
 }
 
 time.post-time {
