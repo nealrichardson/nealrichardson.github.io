@@ -29,6 +29,7 @@ ignoreFiles = ["\\.Rmd$", "_files$", "_cache$", "CLAUDE\\.md$"]
 
 [params]
     description = "Infrequent, verbose thoughts on software and leadership from Neal Richardson"
+    author = "Neal Richardson"
 
     # # options for highlight.js (version, additional languages, and theme)
     highlightjsVersion = "11.13.0"

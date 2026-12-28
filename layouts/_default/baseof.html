@@ -20,27 +20,15 @@
 
   {{ partial "meta/name-author" . }}
   {{ template "_internal/opengraph.html" . }}
-  {{ partial "meta/ogimage" . }}
-  <!-- Site verification -->
-  {{ if .IsHome }} {{ partial "site-verification" . }} {{ end }}
-  <!-- add googleAnalytics in config.toml -->
-  {{ template "_internal/google_analytics.html" . }}
   {{ with .OutputFormats.Get "RSS" }} <link href="{{ .RelPermalink }}" rel="alternate" type="application/rss+xml" title="{{ site.Title }}" /> {{ end }}
 
-  <link rel="canonical" href="{{ .Permalink }}"> {{ if (isset .Params "prev") }}
-  <link rel="prev" href="{{ .Params.prev }}"> {{ end }} {{ if (isset .Params "next") }}
-  <link rel="next" href="{{ .Params.next }}"> {{ end }}
+  <link rel="canonical" href="{{ .Permalink }}">
 
   {{ partial "favicon" . }}
 
   <link href="{{ "/css/font.css" | relURL }}" rel="stylesheet" type="text/css">
-  <link href="{{ "/css/kube.min.css" | relURL }}" rel="stylesheet" type="text/css">
-  <link href="{{ "/css/kube.legenda.css" | relURL }}" rel="stylesheet" type="text/css">
-  <link href="{{ "/css/highlight.css" | relURL }}" rel="stylesheet" type="text/css">
-  <link href="{{ "/css/main.css" | relURL }}" rel="stylesheet" type="text/css">
-  <!-- <link href="{{ "/css/kube.demo.css" | relURL }}" rel="stylesheet" type="text/css"> -->
-<!-- Your own theme here -->
- <link href="{{ "/css/custom.css" | relURL }}" rel="stylesheet" type="text/css">
+  <link href="{{ "/css/site.css" | relURL }}" rel="stylesheet" type="text/css">
+  <link href="{{ "/css/custom.css" | relURL }}" rel="stylesheet" type="text/css">
 </head>
 
 
@@ -48,8 +36,6 @@
   <header>{{ block "header" . }}{{ end }}</header>
   <main>{{ block "main" . }}{{ end }}</main>
   <footer>{{ block "footer" . }}{{ end }}</footer>
-
-
 </body>
 
 </html>
