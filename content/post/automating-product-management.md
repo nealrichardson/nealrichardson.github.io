@@ -13,13 +13,13 @@ At [Crunch](https://crunch.io/), I lead both engineering and product management.
 
 # More managing, less making
 
-{{< figure src="https://maritime.org/doc/pt/know/img/pg15.jpg" class="floating-right halfwidth" attr="'Jam sessions, razzle-dazzle cowboy stuff, and hot-shot vocalizing are all very amusing to you if you are a lunk head.'" attrlink="https://maritime.org/doc/pt/know/">}}
+{{< figure src="/img/octopus-talker.jpg" class="floating-right halfwidth" attr="'Jam sessions, razzle-dazzle cowboy stuff, and hot-shot vocalizing are all very amusing to you if you are a lunk head.'" attrlink="https://maritime.org/doc/pt/know/">}}
 
 In this current phase, two challenges have become particularly acute. First, since the range of topics I need to coordinate has expanded, **I'm spread thin**. I work with stakeholders to set the product roadmap, with product leads to turn those needs into requirements and specifications, and with the engineering teams to get those built; and then I communicate about what we've built. (And then there's support, recruiting, and all sorts of fun things that pop up.) The more we build, the more users and other stakeholders we get, and the more developers we hire, the more work each of those becomes. That's good---I just have less time and attention to devote to each.
 
 Delegating helps, and indeed, we recently promoted a few developers to be team leads, so I now manage managers. (That's its own [learning experience](http://larahogan.me/blog/transition-meta-management/).) Delegation isn't a cure-all, though: I still need to check in and make sure that things have been carried out as needed and on schedule. That means a lot of interrupting and context switching, which are productivity draining. Moreover, I have to *remember* that I need to follow up---that takes up too much mental space. It's easy to forget---or worry that I'm forgetting important things.
 
-{{< figure src="https://rforcats.net/assets/img/programmer.png" class="floating-left halfwidth" attr="R for Cats---a good cause" attrlink="https://rforcats.net/">}}
+{{< figure src="/img/cat-programmer.jpg" class="floating-left halfwidth" attr="R for Cats---a good cause" attrlink="https://rforcats.net/">}}
 
 Second, **I like writing code, but I don't get to do it anymore**. My time is better spent supporting the team to ship the best product, helping everyone else be more productive: in short, being a **[force](http://aboveandbeyondkm.com/2011/09/are-you-a-force-multiplier.html) [multiplier](https://medium.com/javascript-scene/the-essential-guide-to-building-balanced-development-teams-b051a62acc80)**. Taking an afternoon to write code means I'm neglecting those other needs. Moreover, insisting on contributing code would be irresponsible because I would inevitably not deliver on time---I get interrupted too much.
 
