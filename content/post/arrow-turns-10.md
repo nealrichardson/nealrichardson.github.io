@@ -68,7 +68,7 @@ This was the point from the beginning. There's this [pair of graphics](https://a
 
 The idea is that all of these projects would only need to implement one export and import format, not N different ones, in order to integrate with each other. Sounds great! But that means, from the Arrow perspective, that you still have N projects you need to get to adopt your one true format. And the value of that format increases with the number of projects that adopt it---but it's zero value for the first project to implement it. So you have a chicken-and-egg problem, and you need to convince people to change their behavior.
 
-But the ambition of Arrow is actually bigger than just writing adapters. In fact, I content that Arrow is actually a radical social project.
+But the ambition of Arrow is actually bigger than just writing adapters. In fact, I contend that Arrow is actually a radical social project.
 
 ![Source image: Fragment from a mural by Roberto Rodríguez Navarro at Zapata's old home in Anenecuilco, Morelos, https://www.flickr.com/photos/25222005@N08/4308675698. But with Arrow logos superimposed over the bullets.](/img/zapata.jpg)
 
@@ -123,7 +123,7 @@ All of this work was (and still is) deeply technical, of course!
 But at least for the work I was involved in, there were always two goals in mind. the immediate technical goal, of course, but also keeping in mind the social aspect, changing behavior, of getting people to believe that it was safe and wise to build on Arrow, that we said this was going to be the standard, and we were grinding in order to make that a reality.
 It is unglamorous work, but it was essential to establishing the trust that the libraries are safe, complete, and reliable to build on.
 
-The 1.0 release was an important milestone, but ultimately not a technical one; the difference between the contents 0.15 and 1.0 libraries was not as significant as the signal of "1.0". The format had de facto been stable for many releases prior. However, while many projects had started adopting Arrow prior to 1.0, many more were waiting for 1.0 as a signal that Arrow was stable.
+The 1.0 release was an important milestone, but ultimately not a technical one; the difference between the contents of the 0.15 and 1.0 libraries was not as significant as the signal of "1.0". The format had de facto been stable for many releases prior. However, while many projects had started adopting Arrow prior to 1.0, many more were waiting for 1.0 as a signal that Arrow was stable.
 
 ## Early proof points
 
@@ -162,8 +162,7 @@ I remember many times receiving a bug report or enhancement request, and if it w
 
 When issues like these would get reported, I could have just made the fix myself and it would have been faster. However, though the *technical* end result would be the same, the *social* end result would be very different. By inviting the reporter contribute, we could have the bug fix *and* someone new who feels like they had a hand in making this project. Maybe that would make the more likely to use our tools. Maybe if they had a positive experience engaging with us once, they would come back and do it again. you never know whether that person might end up as a core maintainer one day.
 
-<!-- TODO when video available: add link -->
-Alenka Frim, at her great PyData keynote on Tuesday, touched on these and other things that Arrow maintainers do to try to make it less scary to start contributing, from adding "good first issue" and other labels on issues in GitHub to just being responsive and eager to help on pull requests.
+[Alenka Frim, at her great PyData keynote on Tuesday](https://www.youtube.com/watch?v=6YoLlcF7cKM), touched on these and other things that Arrow maintainers do to try to make it less scary to start contributing, from adding "good first issue" and other labels on issues in GitHub to just being responsive and eager to help on pull requests.
 She also was one of the authors of the [New Contributor Guide](https://arrow.apache.org/docs/developers/overview.html) on the Arrow documentation site, which is fantastic. Have a look at it: not only is it extensive, even including some language-specific tutorials, but the overal tone and structure is just right. Independent of the specific content of the pages, it sends a clear signal to the reader: you're welcome here, we're glad you're interested in joining us, and we're here to support you.
 
 All of this effort to be open and welcoming to new contributors is something I'm very proud of supporting in my time working on Arrow. Every current member of the PMC at some point had a first commit, a first interaction with the project, and it must have been positive enough for them to keep coming back. Every first time issue reporter and contributor is a potential future PMC member, given enough time and support to become a part of the community.

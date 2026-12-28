@@ -28,7 +28,7 @@ ignoreFiles = ["\\.Rmd$", "_files$", "_cache$", "CLAUDE\\.md$"]
     url = "https://www.linkedin.com/in/enpiar/"
 
 [params]
-    description = "A website built with Hugo."
+    description = "Infrequent, verbose thoughts on software and leadership from Neal Richardson"
 
     # # options for highlight.js (version, additional languages, and theme)
     highlightjsVersion = "11.13.0"
