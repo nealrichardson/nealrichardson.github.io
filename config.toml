@@ -2,7 +2,6 @@ baseurl = "/"
 relativeurls = false
 locale = "en-us"
 title = "A Blog"
-theme = "kube"
 ignoreFiles = ["\\.Rmd$", "_files$", "_cache$", "CLAUDE\\.md$"]
 
 [permalinks]
