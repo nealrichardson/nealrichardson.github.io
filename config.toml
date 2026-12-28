@@ -1,8 +1,7 @@
-baseurl = "/"
+baseurl = "https://enpiar.com/"
 relativeurls = false
 locale = "en-us"
 title = "A Blog"
-theme = "kube"
 ignoreFiles = ["\\.Rmd$", "_files$", "_cache$", "CLAUDE\\.md$"]
 
 [permalinks]
@@ -22,23 +21,20 @@ ignoreFiles = ["\\.Rmd$", "_files$", "_cache$", "CLAUDE\\.md$"]
     url = "/about/"
 
 [[menu.social]]
-    name = "fa-github fa-lg"
+    name = "GitHub"
+    identifier = "github"
     url = "https://github.com/nealrichardson"
 [[menu.social]]
-    name = "fa-linkedin fa-lg"
+    name = "LinkedIn"
+    identifier = "linkedin"
     url = "https://www.linkedin.com/in/enpiar/"
 
 [params]
-    description = "A website built with Hugo."
+    description = "Infrequent, verbose thoughts on software and leadership from Neal Richardson"
+    author = "Neal Richardson"
 
     # # options for highlight.js (version, additional languages, and theme)
-    highlightjsVersion = "11.11.1"
+    highlightjsVersion = "11.13.0"
     highlightjsCDN = "//cdnjs.cloudflare.com/ajax/libs/"
-    highlightjsLang = ["r", "yaml"]
+    highlightjsLang = []
     highlightjsTheme = "color-brewer"
-
-    [params.logo]
-    url = "logo.png"
-    width = 50
-    height = 50
-    alt = "Logo"

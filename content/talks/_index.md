@@ -22,7 +22,7 @@ Here are slides from a few talks I've given over the years:
 -   [Fast Data Access in R and Python With Apache Arrow](/talks/odsc-west-2020/): Review latest features in the 2.0.0 release of Apache Arrow and build up to an example of using the Flight RPC framework to ship data. Tutorial presented at the [ODSC West 2020](https://odsc.com/speakers/fast-data-access-in-r-and-python-with-apache-arrow/) conference, October 2020.
 
 -   [Speeding Up Data Access With Apache Arrow](/talks/nyr-2020/) ([video](https://www.youtube.com/watch?v=p87NFQbTP-A)):
-Overview of enhancements from 2020 in the `arrow` R package, plus some CSV reading benchmarks. Talk given at the [New York (virtual) R Conference](https://rstats.ai/nyr/), August 2020.
+Overview of enhancements from 2020 in the `arrow` R package, plus some CSV reading benchmarks. Talk given at the [New York (virtual) R Conference](https://rstats.ai/), August 2020.
 
 -   [Accelerating Analytics With Apache Arrow](/talks/rstudio-conf-2020/) ([video](https://www.rstudio.com/resources/rstudioconf-2020/accelerating-analytics-with-apache-arrow/)):
 What Arrow is,

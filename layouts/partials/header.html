@@ -1,15 +1,10 @@
 {{ partial "head_highlightjs" . }}
-<div class="show-sm">
-    <div id="nav-toggle-box">
-      <div id="nav-toggle-brand">
-        <a href="/">All posts</a>
-      </div><a data-component="toggleme" data-target="#top" href="#" id="nav-toggle"><i class="kube-menu"></i></a>
-    </div>
-  </div>
-  <div class="hide-sm" id="top">
+<div id="top">
     <div id="top-brand">
         enpiar
     </div>
+    <button type="button" id="nav-toggle" class="show-sm" aria-label="Menu" aria-controls="top-menu" aria-expanded="false"><i class="kube-menu" aria-hidden="true"></i></button>
+    <div id="top-menu" class="hide-sm">
     <nav id="top-nav-main">
       <ul>
           {{ $currentPage := . }}
@@ -21,8 +16,15 @@
     <nav id="top-nav-extra">
       <ul>
           {{ range .Site.Menus.social }}
-              <li><a href="{{ .URL }}"><span class="fa {{ .Name }}"></span></a></li>
+              <li><a href="{{ .URL }}" aria-label="{{ .Name }}"><span>{{ partial (printf "icons/%s.html" .Identifier) . }}</span></a></li>
           {{end}}
       </ul>
     </nav>
+    </div>
   </div>
+  <script>
+    document.getElementById("nav-toggle").addEventListener("click", function () {
+      const hidden = document.getElementById("top-menu").classList.toggle("hide-sm");
+      this.setAttribute("aria-expanded", String(!hidden));
+    });
+  </script>

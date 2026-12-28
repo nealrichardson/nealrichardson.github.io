@@ -14,7 +14,7 @@ To solve these problems, I developed the [httptest](https://enpiar.com/r/httptes
 
 # The basics
 
-{{< figure src="https://charlespaolino.files.wordpress.com/2010/10/tin-can-1.jpg" class="floating-right halfwidth" attr="'Can you hear me now?'" attrlink="https://charlespaolino.com/tag/tin-can-and-string-telephone/">}}
+{{< figure src="/img/tin-can-telephone.jpg" class="floating-right halfwidth" attr="'Can you hear me now?'" attrlink="https://charlespaolino.com/tag/tin-can-and-string-telephone/">}}
 
 APIs provide a contract: if you make this request, the service will return this response. So writing an API client is all about making the right requests and handling the responses correctly. Even though these questions are the essentials that you'd want to have covered, without a testing setup like `httptest`, they can be challenging to test. `httptest` is designed not only to make testing requests and responses simple but also to make your tests easily readable.
 
@@ -73,7 +73,7 @@ The expected results themselves are strings, easily readable in your test code.
 
 ## 3. Can I handle the server's response?
 
-{{< figure src="https://img.memecdn.com/what-is-this_o_2856875.jpg" class="floating-right halfwidth" attr="'What Is This?'" attrlink="https://www.memecenter.com/fun/2856875/what-is-this">}}
+{{< figure src="/img/are-you-mocking-me.jpg" class="floating-right halfwidth" attr="'What Is This?'" attrlink="https://www.memecenter.com/fun/2856875/what-is-this">}}
 
 In a second context that the package provides, `with_mock_api`, HTTP requests are intercepted and mapped to local file paths, factoring in the request URL, query, and method. If the file exists, it is loaded and returned as the response; if it does not, an error with a message containing the request information is raised, just as in `without_internet`. By supplying mock files, we can test the behavior of our code that handles API responses.
 
@@ -116,7 +116,7 @@ This next set of issues are either difficult, costly, or impossible to test even
 
 ## 4. Error handling
 
-{{< figure src="https://httpstatusdogs.com/img/400.jpg" class="floating-left halfwidth" attr="HTTP Status Dogs" attrlink="https://httpstatusdogs.com/400-bad-request">}}
+{{< figure src="/img/http-status-dogs-400.jpg" class="floating-left halfwidth" attr="HTTP Status Dogs" attrlink="https://httpstatusdogs.com/400-bad-request">}}
 
 When you make an invalid API request, the server may return useful information about why your request was bad. Different APIs have different conventions for returning that information, however, so your code will probably need special logic for handling different server responses. You can include fast, networkless tests for your error handling code by first using `capture_requests` to record the server's response to an invalid (real) request, and then writing tests against that fixture.
 
@@ -141,7 +141,7 @@ in an R session against the real Pivotal Tracker API using my authentication tok
 
 ## 5. Rare or difficult-to-trigger server behavior
 
-{{< figure src="https://httpstatusdogs.com/img/429.jpg" class="floating-right halfwidth" attr="HTTP Status Dogs" attrlink="https://httpstatusdogs.com/429-too-many-requests">}}
+{{< figure src="/img/http-status-dogs-429.jpg" class="floating-right halfwidth" attr="HTTP Status Dogs" attrlink="https://httpstatusdogs.com/429-too-many-requests">}}
 
 APIs may behave differently in extreme circumstances. When handling large requests or a high volume of requests, some APIs respond by advising users that they should back off. This rate-limiting behavior needs to be handled by your code that communicates with the API, yet it is difficult to test against a real server: you may not know what threshold triggers the rate limiting; if you did, it would likely take a lot of requesting (i.e. time) to trigger the limit; and then if you manage to hit the limit, then you can't run anymore tests against the API!
 
@@ -194,8 +194,6 @@ Behind the scenes, however, two (mocked) requests are made. The first one hits [
 and the [second one](https://github.com/nealrichardson/pivotaltrackR/blob/0852ae8ff5fd3dcd0bf036e011dd59d9211cf707/tests/testthat/www.pivotaltracker.com/services/v5/projects/12345/stories-97adb9.json) has `"offset":3` and contains records 4 and 5. The mock file paths contain the hash of the query parameters in the requests made, which is how they are distinguished. I did create them from an actual API response, but because the fixtures are plain-text files I can see and edit, I could reduce the actual size down from the 100 results per page that the API paginates at to 3 per page so that the size of the test data is smaller. The code follows the correct logic, following what the server responds with.
 
 ## 7. Code that shouldn't make a request
-
-{{< figure src="http://cf.chucklesnetwork.com/items/8/3/5/2/3/original/what-if-silence-is-just-another-type-of-sound.jpg" class="floating-right halfwidth" attr="Conspiracy Keanu" attrlink="http://creatememe.chucklesnetwork.com/memes/83523/what-if-silence-is-just-another-type-of-sound/">}}
 
 Mocking API responses isn't the only thing you might want to do in order to test your code. Sometimes, the request that matters is the one you don't make. Here's a example of how `without_internet` can be used to assert that code that should not make network requests in fact does not. This is a simplified version of a test from the [httpcache](https://enpiar.com/r/httpcache/) package, a library that implements a query cache for HTTP requests in R. The point of the query cache is that only the first time you make a certain GET request should it hit the remote API; subsequent requests should read from the cache and not make a request. The test first makes a request (artificially, using `with_fake_http`, the third test context the package provides) to prime the cache.
 

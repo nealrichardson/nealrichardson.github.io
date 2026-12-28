@@ -7,3 +7,4 @@ static/post/*_files/*
 *.orig
 .Rproj.user
 .hugo_build.lock
+.quarto/

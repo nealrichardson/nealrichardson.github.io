@@ -218,9 +218,27 @@ figcaption p {
     font-weight: 200;
 }
 
-#nav-toggle-brand {
-    width: 180px;
-    margin: auto;
+/* Undo the default button styling for the menu toggle */
+#nav-toggle, #nav-toggle:hover {
+    min-height: 0;
+    background: none;
+    border: none;
+    color: #408AB4;
+    font: inherit;
+    font-size: 25px;
+    padding: 8px;
+    margin-left: auto;
+    margin-right: -10px;
+}
+
+#nav-toggle:hover {
+    color: #65C6C4;
+}
+
+#top-menu {
+    display: flex;
+    flex: 1;
+    align-items: center;
 }
 
 #top #top-nav-extra span, #top #top-nav-extra a {
@@ -228,6 +246,11 @@ figcaption p {
     padding: 0 8px;
     color: #408AB4;
     font-size: 25px;
+}
+
+#top-nav-extra svg {
+    height: 1em;
+    vertical-align: -0.125em;
 }
 
 #top #top-nav-extra span:hover, #top #top-nav-extra a:hover {
@@ -245,8 +268,25 @@ figcaption p {
 }
 
 #top {
-    height: 50px;
+    min-height: 50px;
+    height: auto;
     background: #f8f8f8
+}
+
+/* On small screens the links drop below the title, inside the header */
+@media (max-width: 768px) {
+    #top {
+        flex-wrap: wrap;
+    }
+    /* Same height open or closed, so the title doesn't shift */
+    #top-brand {
+        line-height: 49px;
+    }
+    #top-menu {
+        display: block;
+        flex: 0 0 100%;
+        padding-bottom: 8px;
+    }
 }
 
 time.post-time {
