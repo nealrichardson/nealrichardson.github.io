@@ -52,27 +52,6 @@ h1, h2, h3, h4, h5, h6 {
   font-size: 15px;
   margin-top: -20px; }
 
-#nav-toggle-box {
-  display: flex;
-  align-items: center;
-  padding: 8px 16px; }
-
-#nav-toggle {
-  margin-left: auto;
-  color: #000;
-  text-decoration: none;
-  padding: 2px 8px; }
-
-#nav-toggle-brand {
-  position: relative;
-  top: -1px; }
-
-#nav-toggle-brand a,
-#nav-toggle-brand span {
-  color: #000;
-  font-weight: bold;
-  text-decoration: none; }
-
 #top {
   display: flex;
   align-items: center;
@@ -1052,14 +1031,8 @@ tr.border-none td {
     text-decoration: underline; }
 
 @media (max-width: 768px) {
-  #top {
-    display: block;
-    height: auto;
-    padding-bottom: 24px; }
     #top ul {
       display: block; }
-    #top #top-brand {
-      display: none; }
     #top #top-nav-main {
       padding: 0;
       border: none; }

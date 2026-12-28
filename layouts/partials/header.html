@@ -1,15 +1,10 @@
 {{ partial "head_highlightjs" . }}
-<div class="show-sm">
-    <div id="nav-toggle-box">
-      <div id="nav-toggle-brand">
-        <a href="/">All posts</a>
-      </div><button type="button" id="nav-toggle" aria-label="Menu" aria-controls="top" aria-expanded="false"><i class="kube-menu" aria-hidden="true"></i></button>
-    </div>
-  </div>
-  <div class="hide-sm" id="top">
+<div id="top">
     <div id="top-brand">
         enpiar
     </div>
+    <button type="button" id="nav-toggle" class="show-sm" aria-label="Menu" aria-controls="top-menu" aria-expanded="false"><i class="kube-menu" aria-hidden="true"></i></button>
+    <div id="top-menu" class="hide-sm">
     <nav id="top-nav-main">
       <ul>
           {{ $currentPage := . }}
@@ -25,10 +20,11 @@
           {{end}}
       </ul>
     </nav>
+    </div>
   </div>
   <script>
     document.getElementById("nav-toggle").addEventListener("click", function () {
-      const hidden = document.getElementById("top").classList.toggle("hide-sm");
+      const hidden = document.getElementById("top-menu").classList.toggle("hide-sm");
       this.setAttribute("aria-expanded", String(!hidden));
     });
   </script>
