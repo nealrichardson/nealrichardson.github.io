@@ -16,7 +16,7 @@
     <nav id="top-nav-extra">
       <ul>
           {{ range .Site.Menus.social }}
-              <li><a href="{{ .URL }}"><span class="fa {{ .Name }}"></span></a></li>
+              <li><a href="{{ .URL }}" aria-label="{{ .Name }}"><span>{{ partial (printf "icons/%s.html" .Identifier) . }}</span></a></li>
           {{end}}
       </ul>
     </nav>

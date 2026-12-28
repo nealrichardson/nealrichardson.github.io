@@ -21,10 +21,12 @@ ignoreFiles = ["\\.Rmd$", "_files$", "_cache$", "CLAUDE\\.md$"]
     url = "/about/"
 
 [[menu.social]]
-    name = "fa-github fa-lg"
+    name = "GitHub"
+    identifier = "github"
     url = "https://github.com/nealrichardson"
 [[menu.social]]
-    name = "fa-linkedin fa-lg"
+    name = "LinkedIn"
+    identifier = "linkedin"
     url = "https://www.linkedin.com/in/enpiar/"
 
 [params]

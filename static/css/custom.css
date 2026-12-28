@@ -248,6 +248,11 @@ figcaption p {
     font-size: 25px;
 }
 
+#top-nav-extra svg {
+    height: 1em;
+    vertical-align: -0.125em;
+}
+
 #top #top-nav-extra span:hover, #top #top-nav-extra a:hover {
     color: #65C6C4;
 }
